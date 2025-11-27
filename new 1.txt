@@ -1,0 +1,12 @@
+typedef struct Produit {
+prix: float;
+Name: string;
+Quantite: int;
+}Produit;
+int main(){
+Produits E1;
+E1.prix=200;
+E1.Name="phone x";
+E1.Quantite = 5;
+return 0;
+}
